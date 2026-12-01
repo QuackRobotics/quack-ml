@@ -1,0 +1,4 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
+__pycache__/
+*.pyc
