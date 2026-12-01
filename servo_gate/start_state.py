@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Seeded perturbation of the home pose, so a deterministic gate run can be repeated as a spread."""
 import numpy as np
 

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Stand-up regression with a head-offset overlay: zero command, BEST_WALK_ONNX_2 on any MJCF.
 
 Same loop as harness.py (Playground mujoco_infer.py @ b9be205), with three differences:

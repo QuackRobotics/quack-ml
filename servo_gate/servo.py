@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Per-joint-group servo overrides for the gate harness.
 
 A servo spec is JSON:

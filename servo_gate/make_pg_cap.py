@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Copy Playground open_duck_mini_v2.xml with forcerange capped on leg actuators only.
 Usage: make_pg_cap.py <xmls_dir> <cap_Nm>. Writes open_duck_mini_v2_cap.xml + scene_flat_terrain_cap.xml next to originals."""
 import sys, re, pathlib

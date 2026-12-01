@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Unit tests for servo.SpeedLimit (no Playground needed)."""
 import os
 import sys

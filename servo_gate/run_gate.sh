@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 # Run the servo gate for one spec on the Playground model and back the folder up.
 # Usage: run_gate.sh <spec.json>
 # Env (all required): PY (python with mujoco + onnxruntime), PG_ROOT (Playground checkout),

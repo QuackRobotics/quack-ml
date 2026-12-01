@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Policy loop for any MJCF, copied step-for-step from Playground mujoco_infer.py @ b9be205.
 
 Differences from the reference (by design):

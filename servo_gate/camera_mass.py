@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Camera point mass on the head front face (Woz 2026-11-23: +10 g budget, <= 14 g upper bound).
 
 The camera is a massless-geometry child body of head_assembly (the head_roll body) carrying a point

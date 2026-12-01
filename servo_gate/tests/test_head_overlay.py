@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Unit tests for head_overlay.py (no MuJoCo needed)."""
 import os
 import sys

@@ -1,3 +1,8 @@
+<!--
+SPDX-FileCopyrightText: 2026 QuackRobotics
+SPDX-License-Identifier: MIT
+-->
+
 # servo_gate
 
 CPU-only sim gate for leg servo candidates on the Playground Open Duck Mini v2 model

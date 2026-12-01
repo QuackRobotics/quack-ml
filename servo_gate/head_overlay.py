@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Head-offset overlay on the policy's motor targets (Playground's disabled motor_targets[5:9] path).
 
 BEST_WALK_ONNX_2 ignores the head command slots (obs 9-12), so head offsets are added to the

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Unit tests for servo.py. The Playground tests need PG_ROOT pointing at a b9be205 checkout."""
 import json
 import os
@@ -46,6 +48,8 @@ class LoadSpecTest(unittest.TestCase):
 
     def test_shipped_specs_load(self):
         for fn in os.listdir(SPECS):
+            if not fn.endswith(".json"):  # skip REUSE .license sidecars
+                continue
             load_spec(os.path.join(SPECS, fn))
 
 

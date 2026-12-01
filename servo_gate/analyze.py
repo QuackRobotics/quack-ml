@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Gate metrics for one run folder (actuator_force.npy, base_qpos.npy per physics step).
 
 Usage: analyze.py <outdir> [<cap_Nm>]

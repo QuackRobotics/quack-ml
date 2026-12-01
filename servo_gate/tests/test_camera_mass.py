@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Tests for camera_mass.py. Need PG_ROOT pointing at a Playground b9be205 checkout."""
 import os
 import sys
