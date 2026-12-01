@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 # Backup to the handoff bucket. Fixed 2026-12-01 (code review Major 3):
 #  - set -e: a failed tar/cp stops the script before anything is uploaded or reported
 #  - a partial tarball is renamed *.PARTIAL and never uploaded

@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 # Chief 2026-11-24 15:45: (A) PI heading hold (Atlas: k 0.5, Ki 0.1/s, integral frozen on the 0.1 rad/s clamp, |I|<=0.05 rad/s, reset on stop/wz change, FF off)
 #   walking head yaw 0/+-2/+-3/+-5 at roll 0, plus P-only at the same yaws for the paired delta;
 # (B) P-only reruns at 64 paired DR draws: ctrl, roll -5, roll -8 (ADD overlay, obs 9-12 = 0), woz412 (412.7 g, w412/build.py);

@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 # Chief 2026-11-24 16:41 (3b): PI integral cap sweep |I| <= 0.07 and 0.08 rad/s (k 0.5, Ki 0.1/s, clamp 0.1, FF off, d9447dd) at walking head yaw 0/+-2, roll 0,
 # ADD overlay obs 9-12 = 0, 64 DR paired + 16 nominal. Refs: out_ctl64/PI_y* (cap 0.05) and out_ctl64/P_ctrl / P_y+-2 (P-only), same seeds. Starts after massf8 ALLDONE.
 set -uo pipefail

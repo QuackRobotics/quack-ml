@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 # Chief 2026-11-24 16:41 (3a): mass regression on Woz head_grams_v1 rows @ quack-core PR #8 f8e96d5 (massf8/build.py), 64 DR paired + 16 nominal,
 # walk vx 0.15, head yaw 0 (no overlay), P-only (ref out_ctl64/P_ctrl) and PI d9447dd (ref out_ctl64/PI_y0), same seeds. Final-disc rows first (worst case A 418.67 g).
 set -uo pipefail

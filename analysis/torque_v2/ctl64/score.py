@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Score out_ctl64 (Chief 2026-11-24 15:45: A PI heading hold, B 64-draw P-only reruns, C ctrl-vs-ctrl seed spread).
 Per run (t 20-100 s): fell, body vx, median/max |heading err| (deg), sat fraction, body yaw rate (deg/s), PI integral |I| (rad/s).
 Per case: median and p95 over draws, Atlas gate fails (median|err|<=3, max|err|<=6, sat<5%), paired delta vs its reference

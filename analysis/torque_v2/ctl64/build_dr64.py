@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Chief 2026-11-24 15:45 (B/C): extend the paired light-DR set from 32 to 64 draws for rows ctrl and woz412.
 Same method as head/dr/build_dr.py: draw k uses rng(20261124+k), 15 link masses x U(0.9,1.1), floor mu U(0.5,1.0), inertia not scaled.
 k00 is regenerated in memory for both rows and must equal the existing files byte for byte (same method). Writes k32..k63 only; refuses to overwrite."""

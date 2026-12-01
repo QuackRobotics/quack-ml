@@ -1,3 +1,8 @@
+<!--
+SPDX-FileCopyrightText: 2026 QuackRobotics
+SPDX-License-Identifier: MIT
+-->
+
 # torque_v2 analysis scripts (Hinton)
 
 Scripts that produced the 2026-11-24 head-mass / heading-hold results, copied from razer

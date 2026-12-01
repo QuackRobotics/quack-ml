@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Chief 2026-11-24 15:52/15:58/16:41: mass regression on Woz head_grams_v1 rows at quack-core PR #8 f8e96d5 ("Row + eye light" table,
 proto + final disc; masses unchanged vs 3fb2e91, CoM z -0.03..-0.04 mm). Parent MJCF 968b18de; only head_assembly <inertial> changed,
 Woz full inertia (Ixx Iyy Izz Ixy Ixz Iyz, about CoM, head_assembly axes). Light DR k00..63 = same method as head/dr/build_dr.py

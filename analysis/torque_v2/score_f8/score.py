@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Score out_massf8 + out_capf (Chief 16:41 11-24) vs out_ctl64 refs, same metrics/gate as ctl64/score.py."""
 import json, os, numpy as np
 W=os.path.expanduser("~/quack-core/hinton/torque_v2"); C=f"{W}/out_ctl64"; STEADY=slice(1000,None); DT=0.02

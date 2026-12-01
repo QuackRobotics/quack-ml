@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
 """Rescore paired delta on BOTH metrics (Chief 2026-12-01 22:40, fixes review Major 1).
 No reruns: reads existing out_ctl64 / out_massf8 / out_capf heading_hold.npy.
 Per run: errmed = median |heading err| (deg), t >= 20 s. Paired delta d = errmed(case) - errmed(ref), same DR model + same --seed key.
