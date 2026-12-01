@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: 2026 QuackRobotics
+# SPDX-License-Identifier: MIT
+#
+# Convention for every QuackRobotics repo: the last job is named exactly `ci`,
+# needs every other job, and is the only check branch protection requires.
+# Actions are pinned to full commit SHAs; the comment names the tag.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  reuse:
+    name: REUSE lint
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
+      - uses: fsfe/reuse-action@bb774aa972c2a89ff34781233d275075cbddf542  # v5.0.0
+
+  ci:
+    name: ci
+    if: always()
+    needs: [reuse]
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Gate on all jobs
+        run: |
+          echo "needs results: ${{ join(needs.*.result, ' ') }}"
+          if [ "${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped') }}" = "true" ]; then
+            echo "a required job did not succeed"; exit 1
+          fi

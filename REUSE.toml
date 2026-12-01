@@ -1,0 +1,7 @@
+version = 1
+
+# quack-ml is MIT today (see LICENSE). This file records that; it does not relicense.
+[[annotations]]
+path = ["README.md", "REUSE.toml"]
+SPDX-FileCopyrightText = "2026 QuackRobotics"
+SPDX-License-Identifier = "MIT"
